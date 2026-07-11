@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page-title">Ivan | Network Automation & Infrastructure Engineer</title>
+    <meta name="description" content="Portfolio of Ivan, a Network Engineer & Infrastructure Automation Specialist based in Ireland.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Elements for aesthetics -->
+    <div class="bg-glow top-glow"></div>
+    <div class="bg-glow bottom-glow"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">ivan<span>.sys_</span></a>
+            
+            <!-- Language Switcher Flags -->
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="en-US" title="English (US)">
+                    <svg class="flag-icon" viewBox="0 0 512 512">
+                        <clipPath id="circle-clip-us"><circle cx="256" cy="256" r="256"/></clipPath>
+                        <g clip-path="url(#circle-clip-us)">
+                            <path d="M0 0h512v512H0z" fill="#fff"/>
+                            <path d="M0 0h512v39H0zm0 78h512v39H0zm0 78h512v39H0zm0 78h512v39H0zm0 78h512v39H0zm0 78h512v39H0zm0 78h512v39H0z" fill="#bd3d44"/>
+                            <path d="M0 0h256v272H0z" fill="#192f5d"/>
+                            <g fill="#fff">
+                                <circle cx="40" cy="40" r="8"/><circle cx="90" cy="40" r="8"/><circle cx="140" cy="40" r="8"/><circle cx="190" cy="40" r="8"/><circle cx="240" cy="40" r="8"/>
+                                <circle cx="65" cy="80" r="8"/><circle cx="115" cy="80" r="8"/><circle cx="165" cy="80" r="8"/><circle cx="215" cy="80" r="8"/>
+                                <circle cx="40" cy="120" r="8"/><circle cx="90" cy="120" r="8"/><circle cx="140" cy="120" r="8"/><circle cx="190" cy="120" r="8"/><circle cx="240" cy="120" r="8"/>
+                                <circle cx="65" cy="160" r="8"/><circle cx="115" cy="160" r="8"/><circle cx="165" cy="160" r="8"/><circle cx="215" cy="160" r="8"/>
+                                <circle cx="40" cy="200" r="8"/><circle cx="90" cy="200" r="8"/><circle cx="140" cy="200" r="8"/><circle cx="190" cy="200" r="8"/><circle cx="240" cy="200" r="8"/>
+                                <circle cx="65" cy="240" r="8"/><circle cx="115" cy="240" r="8"/><circle cx="165" cy="240" r="8"/><circle cx="215" cy="240" r="8"/>
+                            </g>
+                        </g>
+                    </svg>
+                </button>
+
+                <button class="lang-btn" data-lang="es" title="Español">
+                    <svg class="flag-icon" viewBox="0 0 512 512">
+                        <clipPath id="circle-clip-es"><circle cx="256" cy="256" r="256"/></clipPath>
+                        <g clip-path="url(#circle-clip-es)">
+                            <path d="M0 0h512v128H0z" fill="#c8102e"/>
+                            <path d="M0 128h512v256H0z" fill="#ffc400"/>
+                            <path d="M0 384h512v128H0z" fill="#c8102e"/>
+                            <circle cx="140" cy="256" r="30" fill="#c8102e"/>
+                            <circle cx="140" cy="256" r="18" fill="#ffc400"/>
+                        </g>
+                    </svg>
+                </button>
+                <button class="lang-btn" data-lang="pt-BR" title="Português">
+                    <svg class="flag-icon" viewBox="0 0 512 512">
+                        <clipPath id="circle-clip-br"><circle cx="256" cy="256" r="256"/></clipPath>
+                        <g clip-path="url(#circle-clip-br)">
+                            <path d="M0 0h512v512H0z" fill="#009739"/>
+                            <path d="M256 50L462 256L256 462L50 256Z" fill="#fedf00"/>
+                            <circle cx="256" cy="256" r="110" fill="#002776"/>
+                            <path d="M150 270 Q256 210 362 270" fill="none" stroke="#fff" stroke-width="12"/>
+                        </g>
+                    </svg>
+                </button>
+            </div>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about" data-i18n="nav-about">About</a></li>
+                    <li><a href="#projects" data-i18n="nav-projects">Projects</a></li>
+                    <li><a href="#skills" data-i18n="nav-skills">Skills</a></li>
+                    <li><a href="#certifications" data-i18n="nav-certifications">Certifications</a></li>
+                    <li><a href="#contact" class="btn-primary nav-btn" data-i18n="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="container hero-grid">
+                
+                <!-- Left: Content & Avatar -->
+                <div class="hero-content">
+                    <div class="avatar-container">
+                        <!-- Professional SVG Placeholder -->
+                        <img src="assets/headshot-placeholder.svg" alt="Corporate Headshot Placeholder" class="avatar">
+                        <div class="status-badge"><span class="status-dot"></span> <span data-i18n="status-online">Online</span></div>
+                    </div>
+                    
+                    <h1 class="headline" data-i18n="hero-headline">Network Automation <br>& Infrastructure Engineer</h1>
+                    <p class="sub-headline" data-i18n="hero-subheadline">
+                        Bridging the gap between robust routing protocols and modern infrastructure-as-code.
+                    </p>
+                    
+                    <div class="cta-group">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-secondary" data-i18n="hero-btn-github">View GitHub</a>
+                        <a href="#" class="btn-secondary" data-i18n="hero-btn-cv">Download CV</a>
+                        <a href="#contact" class="btn-primary" data-i18n="hero-btn-contact">Contact Me</a>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive Terminal Widget -->
+                <div class="hero-visual">
+                    <div class="terminal-widget">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="terminal-title">bash - ssh admin@core-router-01 - 80x24</span>
+                        </div>
+                        <div class="terminal-body" id="terminal-body">
+                            <!-- JS will populate this -->
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Live Status Bar -->
+        <section class="status-bar-section">
+            <div class="container">
+                <div class="status-bar">
+                    <div class="status-item">
+                        <span class="label" data-i18n="status-bgp-label">BGP Peers:</span> <span class="value success" data-i18n="status-bgp-value">ESTABLISHED</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="label" data-i18n="status-pipe-label">Pipeline:</span> <span class="value success" data-i18n="status-pipe-value">PASSING</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="label" data-i18n="status-latency-label">Core Latency:</span> <span class="value" data-i18n="status-latency-value">8ms (Dublin)</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="label" data-i18n="status-sys-label">System:</span> <span class="value" data-i18n="status-sys-value">Ubuntu 22.04 LTS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="about-title">About Me</h2>
+                    <div class="line"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text glass-card">
+                        <p data-i18n="about-p1">
+                            With over 5 years of progressive experience in IT infrastructure and telecommunications, my career has evolved from leading technical support teams to currently serving as an integral member of the Network Operations Center (NOC). My expertise lies in bridging the gap between robust routing protocols (OSPF, BGP) and modern infrastructure-as-code.
+                        </p>
+                        <p data-i18n="about-p2">
+                            I specialize in proactive monitoring (Zabbix), Root Cause Analysis (RCA), and ensuring high availability across complex, multi-vendor environments. Beyond the terminal, I have a proven track record of mentoring N2 support teams, optimizing SLA workflows, and translating technical challenges into business resilience.
+                        </p>
+                    </div>
+                    
+                    <div class="about-visual glass-card">
+                        <h3 data-i18n="about-exp-title">Core Expertise</h3>
+                        <ul class="expertise-list">
+                            <li>
+                                <div class="icon-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                                </div>
+                                <div>
+                                    <h4 data-i18n="about-exp-h1">Hybrid Multi-Vendor Environments</h4>
+                                    <p data-i18n="about-exp-p1">Integrating Cisco, MikroTik, and Datacom hardware.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="icon-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                                </div>
+                                <div>
+                                    <h4 data-i18n="about-exp-h2">Linux Administration</h4>
+                                    <p data-i18n="about-exp-p2">Hardening and optimizing Ubuntu Linux ecosystems.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="icon-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+                                </div>
+                                <div>
+                                    <h4 data-i18n="about-exp-h3">Deep Diagnostics</h4>
+                                    <p data-i18n="about-exp-p3">Advanced packet-level network troubleshooting.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="projects-title">Key Projects</h2>
+                    <div class="line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Ruby</span>
+                                <span class="tag">Regex</span>
+                                <span class="tag">Automation</span>
+                            </div>
+                            <h3 data-i18n="proj1-title">Automated Network Backups (Oxidized)</h3>
+                            <p data-i18n="proj1-desc">
+                                Engineered a centralized backup automation pipeline for multi-vendor hardware (Cisco, MikroTik, Datacom). 
+                                Developed custom Ruby models to parse DmOS CLI outputs seamlessly, ensuring zero garbage characters via Regex filtering.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Ubuntu</span>
+                                <span class="tag">Security</span>
+                                <span class="tag">SSH</span>
+                            </div>
+                            <h3 data-i18n="proj2-title">Linux Server Hardening & Administration</h3>
+                            <p data-i18n="proj2-desc">
+                                Deployed secure, automated access management protocols and SSH key orchestration on Ubuntu environments. 
+                                Ensured robust system defenses meeting strict enterprise security baselines.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Wi-Fi</span>
+                                <span class="tag">CCTV</span>
+                                <span class="tag">PoE</span>
+                                <span class="tag">VLAN</span>
+                                <span class="tag">Rapid Deployment</span>
+                            </div>
+                            <h3 data-i18n="proj3-title">High-Density Event Infrastructure & IP Monitoring</h3>
+                            <p data-i18n="proj3-desc">
+                                Architected and deployed rapid-response network infrastructures for live events. Managed the end-to-end rollout of high-density, cloud-managed Ruijie Wireless Access Points. Integrated Hikvision and Intelbras IP CCTV systems, ensuring strict network segmentation (VLANs) to isolate security video streams from public Wi-Fi. Utilized PoE switches and optimized RF channels for high-availability under heavy concurrent user loads.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-header center">
+                    <h2 data-i18n="skills-title">Technical Stack</h2>
+                    <div class="line"></div>
+                </div>
+                
+                <div class="skills-container">
+                    <div class="skill-badge"><span>BGP</span></div>
+                    <div class="skill-badge"><span>OSPF</span></div>
+                    <div class="skill-badge"><span>Linux</span></div>
+                    <div class="skill-badge"><span>Python</span></div>
+                    <div class="skill-badge"><span>YAML</span></div>
+                    <div class="skill-badge"><span>Datacom</span></div>
+                    <div class="skill-badge"><span>MikroTik</span></div>
+                    <div class="skill-badge"><span>Proxmox</span></div>
+                    <div class="skill-badge"><span>VMware</span></div>
+                    <div class="skill-badge"><span>VoIP</span></div>
+                    <div class="skill-badge"><span>Zabbix</span></div>
+                    <div class="skill-badge"><span>SLA Management</span></div>
+                    <div class="skill-badge"><span>GPON</span></div>
+                    <div class="skill-badge"><span>VLANs</span></div>
+                    <div class="skill-badge"><span>HPE Servers</span></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="certifications-title">Certifications</h2>
+                    <div class="line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    
+                    <!-- Placeholder Cert 1 -->
+                    <div class="project-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="project-content">
+                            <h3 data-i18n="cert1-title">Cisco Certified Network Associate (CCNA)</h3>
+                            <p data-i18n="cert1-issuer">Cisco</p>
+                            <p class="tag" style="display:inline-block; margin-top: 10px;" data-i18n="cert1-date">Jan 2024</p>
+                            <div style="margin-top: 15px;">
+                                <a href="assets/certs/mtcna.pdf" class="btn-primary" style="display: inline-block; font-size: 0.85rem; padding: 6px 14px;" data-i18n="cert-btn" target="_blank">View Certification</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Placeholder Cert 2 -->
+                    <div class="project-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="project-content">
+                            <h3 data-i18n="cert2-title">MikroTik Certified Network Associate (MTCNA)</h3>
+                            <p data-i18n="cert2-issuer">MikroTik</p>
+                            <p class="tag" style="display:inline-block; margin-top: 10px;" data-i18n="cert2-date">Mar 2023</p>
+                            <div style="margin-top: 15px;">
+                                <a href="assets/certs/mtcre.pdf" class="btn-primary" style="display: inline-block; font-size: 0.85rem; padding: 6px 14px;" data-i18n="cert-btn" target="_blank">View Certification</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Placeholder Cert 3 -->
+                    <div class="project-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="project-content">
+                            <h3 data-i18n="cert3-title">Switches DmOS - MPLS</h3>
+                            <p data-i18n="cert3-issuer">Datacom</p>
+                            <p class="tag" style="display:inline-block; margin-top: 10px;" data-i18n="cert3-date">2024</p>
+                            <div style="margin-top: 15px;">
+                                <a href="assets/certs/mpls-l2vpn.pdf" class="btn-primary" style="display: inline-block; font-size: 0.85rem; padding: 6px 14px;" data-i18n="cert-btn" target="_blank">View Certification</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Placeholder Cert 4 -->
+                    <div class="project-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="project-content">
+                            <h3 data-i18n="cert4-title">Switches DmOS - Layer 3</h3>
+                            <p data-i18n="cert4-issuer">Datacom</p>
+                            <p class="tag" style="display:inline-block; margin-top: 10px;" data-i18n="cert4-date">2024</p>
+                            <div style="margin-top: 15px;">
+                                <a href="assets/certs/dmos-layer3.pdf" class="btn-primary" style="display: inline-block; font-size: 0.85rem; padding: 6px 14px;" data-i18n="cert-btn" target="_blank">View Certification</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Placeholder Cert 5 -->
+                    <div class="project-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="project-content">
+                            <h3 data-i18n="cert5-title">Switches DmOS - MPLS</h3>
+                            <p data-i18n="cert5-issuer">Datacom</p>
+                            <p class="tag" style="display:inline-block; margin-top: 10px;" data-i18n="cert5-date">2024</p>
+                            <div style="margin-top: 15px;">
+                                <a href="assets/certs/dmos-mpls.pdf" class="btn-primary" style="display: inline-block; font-size: 0.85rem; padding: 6px 14px;" data-i18n="cert-btn" target="_blank">View Certification</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Placeholder Cert 6 -->
+                    <div class="project-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="project-content">
+                            <h3 data-i18n="cert6-title">RSE SMB Associate</h3>
+                            <p data-i18n="cert6-issuer">Ruijie Networks</p>
+                            <p class="tag" style="display:inline-block; margin-top: 10px;" data-i18n="cert6-date">2026</p>
+                            <div style="margin-top: 15px;">
+                                <a href="assets/certs/rse-smb-associate.png" class="btn-primary" style="display: inline-block; font-size: 0.85rem; padding: 6px 14px;" data-i18n="cert-btn" target="_blank">View Certification</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Placeholder Cert 7 -->
+                    <div class="project-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="project-content">
+                            <h3 data-i18n="cert7-title">RSE SMB Advanced</h3>
+                            <p data-i18n="cert7-issuer">Ruijie Networks</p>
+                            <p class="tag" style="display:inline-block; margin-top: 10px;" data-i18n="cert7-date">2026</p>
+                            <div style="margin-top: 15px;">
+                                <a href="assets/certs/rse-smb-advanced.png" class="btn-primary" style="display: inline-block; font-size: 0.85rem; padding: 6px 14px;" data-i18n="cert-btn" target="_blank">View Certification</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Placeholder Cert 8 -->
+                    <div class="project-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="project-content">
+                            <h3 data-i18n="cert8-title">2026 Reyee CCTV</h3>
+                            <p data-i18n="cert8-issuer">Ruijie Networks</p>
+                            <p class="tag" style="display:inline-block; margin-top: 10px;" data-i18n="cert8-date">2026</p>
+                            <div style="margin-top: 15px;">
+                                <a href="assets/certs/reyee-cctv.png" class="btn-primary" style="display: inline-block; font-size: 0.85rem; padding: 6px 14px;" data-i18n="cert-btn" target="_blank">View Certification</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="contact-wrapper glass-card">
+                    <div class="contact-info">
+                        <h2 data-i18n="contact-title">Let's Connect</h2>
+                        <p data-i18n="contact-desc">Currently open to new opportunities across Europe, particularly in Ireland. Feel free to reach out to discuss network engineering and automation.</p>
+                        <ul class="contact-list">
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                <span>hello@ivan-network.sys</span>
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                <span data-i18n="contact-location">Brasília-DF</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="contact-form-container">
+                        <form class="contact-form" onsubmit="event.preventDefault(); alert(window.formAlertMsg || 'Form submission simulation successful.');">
+                            <div class="form-group">
+                                <label for="name" data-i18n="contact-name-label">Name</label>
+                                <input type="text" id="name" placeholder="John Doe" required data-i18n-ph="contact-name-ph">
+                            </div>
+                            <div class="form-group">
+                                <label for="email" data-i18n="contact-email-label">Email</label>
+                                <input type="email" id="email" placeholder="john@company.com" required data-i18n-ph="contact-email-ph">
+                            </div>
+                            <div class="form-group">
+                                <label for="message" data-i18n="contact-msg-label">Message</label>
+                                <textarea id="message" rows="4" placeholder="How can we work together?" required data-i18n-ph="contact-msg-ph"></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary full-width" data-i18n="contact-btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-left">
+                <span class="logo">ivan<span>.sys_</span></span>
+                <p>&copy; <span id="current-year"></span> <span data-i18n="footer-copyright">Ivan. All rights reserved.</span></p>
+            </div>
+            <div class="footer-right">
+                <a href="#" class="social-link">LinkedIn</a>
+                <a href="#" class="social-link">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
